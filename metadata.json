@@ -1,0 +1,6 @@
+{
+  "name": "Ambot365",
+  "description": "An elegant organic grocery storefront named Ambot365 with an integrated physical delivery simulator map, reward meters, custom filters, and interactive physics-based dropping animations for fresh farm products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
